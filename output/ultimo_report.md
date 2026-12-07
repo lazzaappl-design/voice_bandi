@@ -1,194 +1,258 @@
-# Report bandi Voice — 30/11/2026
+# Report bandi Voice — 07/12/2026
 
-Fonti lette: 59 su 63 · nuovi link candidati: 79 · pagine modificate: 32 · fonti con problemi: 4
+Fonti lette: 59 su 63 · nuovi link candidati: 111 · pagine modificate: 32 · fonti con problemi: 4
 
 > Questi sono **candidati automatici**: vanno verificati sulla fonte primaria prima di entrare in dashboard. Il programma non valuta l'eleggibilità di Voice.
 
 ## Nuovi candidati questa settimana
 
-- ⏰ **Scadenza: 3 dicembre 2026 Aperto Veneto - Avviso pubblico per il contributo straordinario a progetti di rilevanza regionale promossi da Enti del Terzo Settore per iniziative di supporto alle fragilità** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 03/12/2026, 18/12/2026, 22/12/2026 · punteggio 21  
-  https://www.obiettivoeuropa.com/bandi/veneto-avviso-pubblico-per-il-contributo-straordinario-a-progetti-di-rilevanza-regionale-promossi-da-enti-del-terzo-settore-per-iniziative-di-supporto-alle-fragilita
-- ⏰ **Scadenza: 12 febbraio 2027 Aperto Fondazione CR Firenze - Bando per il sostegno alle categorie socialmente svantaggiate Alimentazione e nutrizione Diritti e Cittadinanza Formazione e lavoro Inclusione** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 11/01/2027, 31/01/2027, 12/02/2027 · punteggio 16  
-  https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-bando-per-il-sostegno-alle-categorie-socialmente-svantaggiate
-- ⏰ **Scadenza: 15 gennaio 2027 Aperto Fondazione Carifano - Bando Volontariato, filantropia e beneficienza Diritti e Cittadinanza Inclusione Sociale e Solidarietà Servizi sociali e socio-sanitari Volontari** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 11/01/2027, 15/01/2027, 31/01/2027 · punteggio 16  
-  https://www.obiettivoeuropa.com/bandi/fondazione-carifano-bando-volontariato-filantropia-e-beneficienza
-- ⏰ **Scadenza: 15 gennaio 2027 Aperto Fondazione Carifano - Bando Volontariato, filantropia e beneficienza Diritti e Cittadinanza Inclusione Sociale e Solidarietà Servizi sociali e socio-sanitari Volontari** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 15/01/2027, 28/01/2027 · punteggio 16  
-  https://www.obiettivoeuropa.com/bandi/fondazione-carifano-bando-volontariato-filantropia-e-beneficienza
-- ⏰ **Scadenza: 29 gennaio 2027 In uscita Chiesa Evangelica Valdese – Bando ordinario Otto per Mille Aiuti umanitari e Protezione civile Alimentazione e nutrizione Ambiente e Sviluppo sostenibile Arte e Cul** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 11/01/2027, 29/01/2027, 31/01/2027 · punteggio 15  
-  https://www.obiettivoeuropa.com/bandi/chiesa-evangelica-valdese-bando-ordinario-otto-per-mille
-- ⏰ **Scadenza: 12 febbraio 2027 Aperto Fondazione CR Firenze - Patrocini, richieste fino a 5.000 Euro Diritti e Cittadinanza Educazione e istruzione Inclusione Sociale e Solidarietà Marginalità sociale Sal** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 11/01/2027, 31/01/2027, 12/02/2027 · punteggio 15  
+- ⏰ **Scadenza: 25 gennaio 2027 Aperto Fondazione MPS – Bando Let’s Art! Arte e Cultura Formazione e lavoro Rigenerazione Urbana Ristrutturazione, recupero, riqualificazione Sviluppo e promozione territoria** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 25/01/2027, 29/01/2027 · punteggio 20  
+  https://www.obiettivoeuropa.com/bandi/fondazione-mps-bando-lets-art
+- ⏰ **Scadenza: Ad esaurimento Aperto Puglia - Avviso pubblico per il sostegno di progetti di innovazione sociale Inclusione Sociale e Solidarietà Servizi sociali e socio-sanitari Sostenibilità sociale Coop** — Obiettivo Europa — sostenibilità sociale (Aggregatore) · date: 11/01/2027 · punteggio 18  
+  https://www.obiettivoeuropa.com/bandi/puglia-avviso-pubblico-per-il-sostegno-di-progetti-di-innovazione-sociale
+- ⏰ **Scadenza: 12 febbraio 2027 Aperto Fondazione CR Firenze - Patrocini, richieste fino a 5.000 Euro Diritti e Cittadinanza Educazione e istruzione Inclusione Sociale e Solidarietà Marginalità sociale Sal** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 15/01/2027, 01/02/2027, 12/02/2027 · punteggio 17  
   https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-richieste-fino-a-5000-euro
-- ⏰ **Scadenza: 22 aprile 2027 Aperto Lombardia - Percorsi personalizzati per allievi con disabilità Educazione e istruzione Formazione e lavoro Inclusione Sociale e Solidarietà Servizi sociali e socio-sani** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 18/12/2026, 22/12/2026, 22/04/2027 · punteggio 15  
-  https://www.obiettivoeuropa.com/bandi/lombardia-percorsi-personalizzati-per-allievi-con-disabilita
-- ⏰ **Scadenza: 16 febbraio 2027 Aperto Fondazione Cattolica - Bando una mano a chi sostiene Arte e Cultura Diritti e Cittadinanza Educazione e istruzione Formazione e lavoro Inclusione Sociale e Solidariet** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 03/12/2026, 16/02/2027, 31/12/2027 · punteggio 15  
-  https://www.obiettivoeuropa.com/bandi/fondazione-cattolica-bando-una-mano-a-chi-sostiene
-- ⏰ **Scadenza: 28 gennaio 2027 Aperto Fondazione CR Firenze - Bando per il supporto alla terza età Diritti e Cittadinanza Edilizia Inclusione Sociale e Solidarietà Innovazione tecnologica, digitalizzazione** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 11/01/2027, 28/01/2027, 31/01/2027 · punteggio 14  
-  https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-bando-per-il-supporto-alla-terza-eta
-- ⏰ **Scadenza: 31 dicembre 2026 Aperto Fondazione Marmo - Bando Erogazioni Ambiente e Sviluppo sostenibile Arte e Cultura Diritti e Cittadinanza Educazione e istruzione Formazione e lavoro Inclusione Socia** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 31/12/2026, 11/01/2027, 31/01/2027 · punteggio 14  
-  https://www.obiettivoeuropa.com/bandi/fondazione-marmo-bando-erogazioni
-- ⏰ **Scadenza: 28 febbraio 2027 Aperto Fondazione Carifac - Bando Volontariato Diritti e Cittadinanza Formazione e lavoro Inclusione Sociale e Solidarietà Marginalità sociale Servizi sociali e socio-sanita** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 11/01/2027, 31/01/2027, 28/02/2027 · punteggio 14  
-  https://www.obiettivoeuropa.com/bandi/fondazione-carifac-bando-volontariato
-- ⏰ **Scadenza: 28 febbraio 2027 Aperto Fondazione Carifac - Bando Volontariato Diritti e Cittadinanza Formazione e lavoro Inclusione Sociale e Solidarietà Marginalità sociale Servizi sociali e socio-sanita** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 28/01/2027, 28/02/2027 · punteggio 14  
-  https://www.obiettivoeuropa.com/bandi/fondazione-carifac-bando-volontariato
-- ⏰ **Scadenza: 12 febbraio 2027 Aperto Fondazione CR Firenze - Bando per il sostegno alle categorie socialmente svantaggiate Alimentazione e nutrizione Diritti e Cittadinanza Formazione e lavoro Inclusione** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 27/01/2027, 12/02/2027 · punteggio 14  
-  https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-bando-per-il-sostegno-alle-categorie-socialmente-svantaggiate
-- ⏰ **Scadenza: 28 gennaio 2027 Aperto Fondazione CR Firenze - Bando per il sostegno all’inclusione sociale di persone con disabilità Diritti e Cittadinanza Educazione e istruzione Formazione e lavoro Inclu** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 27/01/2027, 28/01/2027, 12/02/2027 · punteggio 14  
-  https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-bando-per-il-sostegno-allinclusione-sociale-di-persone-con-disabilita
-- ⏰ **Scadenza: 1 dicembre 2026 Aperto Sardegna - Bando per la concessione di contributi a fondo perduto alle imprese del settore lapideo per il ristoro parziale dei maggiori costi sostenuti a seguito dell'** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 01/12/2026, 18/12/2026, 22/12/2026 · punteggio 14  
-  https://www.obiettivoeuropa.com/bandi/sardegna-bando-per-la-concessione-di-contributi-a-fondo-perduto-alle-imprese-del-settore-lapideo-per-il-ristoro-parziale-dei-maggiori-costi-sostenuti-a-seguito-dellincremento-dei-costi-dei-carburanti
-- ⏰ **Scadenza: 29 ottobre 2027 Aperto Fondazione CR Carpi - + Comunità per Parco Santacroce Agricoltura e sviluppo rurale Ambiente e Sviluppo sostenibile Sport Sviluppo e promozione territoriale Cooperativ** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 30/11/2026, 22/12/2026, 29/10/2027 · punteggio 14  
-  https://www.obiettivoeuropa.com/bandi/fondazione-cr-carpi-comunita-per-parco-santacroce
-- ⏰ **Scadenza: 1 febbraio 2027 Aperto GAL Euroleader - Intervento Sottoazione 4 “Investimenti non produttivi nelle aree rurali” Arte e Cultura Servizi Servizi sociali e socio-sanitari Sviluppo e promozione** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 19/01/2027, 01/02/2027 · punteggio 13  
-  https://www.obiettivoeuropa.com/bandi/gal-euroleader-intervento-sottoazione-4-investimenti-non-produttivi-nelle-aree-rurali
-- ⏰ **Scadenza: 11 gennaio 2027 Aperto Fondazione Cassa di Risparmio di Rimini - Bando volontariato-istruzione Diritti e Cittadinanza Educazione e istruzione Inclusione Sociale e Solidarietà Sostenibilità s** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 11/01/2027, 31/01/2027 · punteggio 12  
+- ⏰ **Scadenza: 29 gennaio 2027 Aperto Fondazione CR Firenze - Potenziare e innovare i servizi sociali e sociosanitari del territorio, promuovendo un welfare di prossimità più accessibile, inclusivo e soste** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 29/01/2027, 02/02/2027, 12/02/2027 · punteggio 16  
+  https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-potenziare-e-innovare-i-servizi-sociali-e-sociosanitari-del-territorio-promuovendo-un-welfare-di-prossimita-piu-accessibile-inclusivo-e-sostenibile
+- ⏰ **Scadenza: 1 marzo 2027 Aperto Fondazione Compagnia di San Paolo - Bando per l’anticipazione degli effetti sui territori delle trasformazioni geopolitiche, demografiche e tecnologiche Aerospazio Econom** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 01/03/2027 · punteggio 16  
+  https://www.obiettivoeuropa.com/bandi/fondazione-compagnia-di-san-paolo-bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche
+- ⏰ **Scadenza: 12 ottobre 2027 In uscita Erasmus+ 2027: Azione chiave 1 - Mobilità individuale ai fini dell'apprendimento – Scambi virtuali nel campo dell’istruzione superiore e della gioventù Arte e Cultu** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 12/10/2027 · punteggio 16  
+  https://www.obiettivoeuropa.com/bandi/bando-erasmus-azione-chiave-1-mobilita-individuale-ai-fini-dellapprendimento-scambi-virtuali-nel-campo-dellistruzione-superiore-e-della-gioventu
+- ⏰ **Scadenza: 29 gennaio 2027 Aperto Fondazione CR Firenze - Potenziare e innovare i servizi sociali e sociosanitari del territorio, promuovendo un welfare di prossimità più accessibile, inclusivo e soste** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027 · punteggio 15  
+  https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-potenziare-e-innovare-i-servizi-sociali-e-sociosanitari-del-territorio-promuovendo-un-welfare-di-prossimita-piu-accessibile-inclusivo-e-sostenibile
+- ⏰ **Scadenza: 25 gennaio 2027 Aperto Fondazione MPS – Bando Let’s Art! Arte e Cultura Formazione e lavoro Rigenerazione Urbana Ristrutturazione, recupero, riqualificazione Sviluppo e promozione territoria** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 25/01/2027, 02/02/2027, 12/02/2027 · punteggio 14  
+  https://www.obiettivoeuropa.com/bandi/fondazione-mps-bando-lets-art
+- ⏰ **Scadenza: 9 marzo 2027 In uscita Erasmus+ 2027: Azione chiave 2 – Cooperazione tra organizzazioni e istituzioni – Partenariati di cooperazione Ambiente e Sviluppo sostenibile Cooperazione Internaziona** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 15/02/2027, 09/03/2027 · punteggio 14  
+  https://www.obiettivoeuropa.com/bandi/bando-erasmus-azione-chiave-2-cooperazione-tra-organizzazioni-e-istituzioni-partenariati-di-cooperazione
+- ⏰ **Scadenza: 29 gennaio 2027 In uscita Chiesa Evangelica Valdese – Bando ordinario Otto per Mille Aiuti umanitari e Protezione civile Alimentazione e nutrizione Ambiente e Sviluppo sostenibile Arte e Cul** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 10/12/2026, 29/01/2027, 03/03/2027 · punteggio 14  
+  https://www.obiettivoeuropa.com/bandi/chiesa-evangelica-valdese-bando-ordinario-otto-per-mille
+- ⏰ **Scadenza: 11 gennaio 2027 Aperto Fondazione Cassa di Risparmio di Rimini - Bando volontariato-istruzione Diritti e Cittadinanza Educazione e istruzione Inclusione Sociale e Solidarietà Sostenibilità s** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 10/12/2026, 11/01/2027, 03/03/2027 · punteggio 13  
   https://www.obiettivoeuropa.com/bandi/fondazione-cassa-di-risparmio-di-rimini-bando-volontariato-istruzione
-- ⏰ **Scadenza: 11 gennaio 2027 Aperto Fondazione Cassa di Risparmio di Rimini - Bando volontariato-istruzione Diritti e Cittadinanza Educazione e istruzione Inclusione Sociale e Solidarietà Sostenibilità s** — Obiettivo Europa — sostenibilità sociale (Aggregatore) · date: 11/01/2027 · punteggio 12  
-  https://www.obiettivoeuropa.com/bandi/fondazione-cassa-di-risparmio-di-rimini-bando-volontariato-istruzione
-- ⏰ **Scadenza: 19 gennaio 2027 Aperto Erasmus+ 2027: Azione chiave 2 – Cooperazione tra organizzazioni e istituzioni – Eventi sportivi senza scopo di lucro Diritti e Cittadinanza Fiere ed eventi Formazione** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 19/01/2027 · punteggio 12  
-  https://www.obiettivoeuropa.com/bandi/bando-erasmus-azione-chiave-2-cooperazione-tra-organizzazioni-e-istituzioni-eventi-sportivi-senza-scopo-di-lucro
-- ⏰ **Scadenza: 18 gennaio 2027 Aperto CREA - Culture Moves Europe - Bando per ospitare residenze artistiche Abbigliamento Arte e Cultura Danza Formazione e lavoro Libro e lettura Media e informazione Music** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 18/01/2027, 19/01/2027 · punteggio 12  
-  https://www.obiettivoeuropa.com/bandi/culture-moves-europe-bando-per-ospitare-residenze-artistiche
-- ⏰ **Scadenza: 31 ottobre 2027 Aperto Toscana - Bando Ardsu: Tirocini curriculari anno accademico 2025-2027 Educazione e istruzione Formazione e lavoro Enti no profit / Enti del Terzo Settore Enti pubblici** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 19/01/2027, 31/10/2027 · punteggio 12  
-  https://www.obiettivoeuropa.com/bandi/toscana-bando-ardsu-tirocini-curriculari-anno-accademico
-- ⏰ **Scadenza: 28 gennaio 2027 Aperto Fondazione CR Firenze - Bando per il supporto alla terza età Diritti e Cittadinanza Edilizia Inclusione Sociale e Solidarietà Innovazione tecnologica, digitalizzazione** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 28/01/2027 · punteggio 12  
-  https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-bando-per-il-supporto-alla-terza-eta
-- ⏰ **Scadenza: 31 gennaio 2027 Aperto Fondazione Carifac - Bando Arte Arte e Cultura Ristrutturazione, recupero, riqualificazione Sviluppo e promozione territoriale Turismo Cooperative sociali Enti Ecclesi** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 28/01/2027, 31/01/2027 · punteggio 12  
-  https://www.obiettivoeuropa.com/bandi/fondazione-carifac-bando-arte
-- ⏰ **Scadenza: 21 dicembre 2026 Aperto Sport e Salute - Rigenerazioni Inclusione Sociale e Solidarietà Innovazione tecnologica, digitalizzazione, ICT Manifestazioni Sportive Salute e medicina Sport Support** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 03/12/2026, 21/12/2026, 31/12/2027 · punteggio 12  
-  https://www.obiettivoeuropa.com/bandi/sport-e-salute-rigenerazioni
-- ⏰ **Scadenza: 8 febbraio 2027 Aperto Gal Valli Marecchia e Conca - Intervento SRG 06 VMC AS 04B Valli accessibili e green Inclusione Sociale e Solidarietà Sviluppo e promozione territoriale Transizione ec** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 30/11/2026, 22/12/2026, 08/02/2027 · punteggio 12  
-  https://www.obiettivoeuropa.com/bandi/gal-valli-marecchia-e-conca-intervento-srg-06-vmc-as-04b-valli-accessibili-e-green
-- ⏰ **Scadenza: 23 febbraio 2027 Aperto EMFAF - Miglioramento delle conoscenze scientifiche per rafforzare la base scientifica delle decisioni di gestione nel quadro della politica comune della pesca Agrico** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 19/01/2027, 23/02/2027 · punteggio 11  
-  https://www.obiettivoeuropa.com/bandi/emfaf-miglioramento-delle-conoscenze-scientifiche-per-rafforzare-la-base-scientifica-delle-decisioni-di-gestione-nel-quadro-della-politica-comune-della-pesca
-- ⏰ **Scadenza: 4 dicembre 2026 Aperto Piemonte - Avviso pubblico di finanziamento alle associazioni turistiche pro loco Sviluppo e promozione territoriale Turismo Enti no profit / Enti del Terzo Settore Ba** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 04/12/2026, 14/12/2026, 15/12/2026 · punteggio 11  
-  https://www.obiettivoeuropa.com/bandi/piemonte-avviso-pubblico-di-finanziamento-alle-associazioni-turistiche-pro-loco
-- ⏰ **Scadenza: 10 dicembre 2026 Aperto Piemonte - Promozione e commercializzazione dei prodotti turistici regionali Ambiente e Sviluppo sostenibile Arte e Cultura Festival e mostre Fiere ed eventi Formazio** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 10/12/2026, 27/01/2027, 12/02/2027 · punteggio 10  
-  https://www.obiettivoeuropa.com/bandi/piemonte-promozione-e-commercializzazione-dei-prodotti-turistici-regionali
-- ⏰ **Scadenza: 15 gennaio 2027 Aperto Emilia-Romagna - Interventi di biosicurezza atti a prevenire la peste suina africana Agricoltura e sviluppo rurale Allevamento Benessere e diritti degli animali Suppor** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 31/12/2026, 15/01/2027 · punteggio 9  
-  https://www.obiettivoeuropa.com/bandi/emilia-romagna-interventi-di-biosicurezza-atti-a-prevenire-la-peste-suina-africana
-- ⏰ **Scadenza: Ad esaurimento Aperto MIMIT - Mini contratti di sviluppo: settore automotive Automotive Competitività imprese Economia circolare Energie Rinnovabili Formazione e lavoro Green economy Innovaz** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 14/12/2026, 15/12/2026 · punteggio 9  
-  https://www.obiettivoeuropa.com/bandi/mimit-mini-contratti-di-sviluppo
-- ⏰ **Scadenza: 15 dicembre 2026 Aperto DG Spettacolo - Progetti Speciali Arte e Cultura Manifestazioni culturali Sviluppo e promozione territoriale Enti no profit / Enti del Terzo Settore Enti pubblici Ban** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 15/12/2026, 29/12/2026, 29/01/2027 · punteggio 9  
-  https://www.obiettivoeuropa.com/bandi/dg-spettacolo-fnsv-2026-progetti-speciali
-- ⏰ **Scadenza: 31 gennaio 2027 Aperto Fondazione Carifac - Bando Arte Arte e Cultura Ristrutturazione, recupero, riqualificazione Sviluppo e promozione territoriale Turismo Cooperative sociali Enti Ecclesi** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 11/01/2027, 31/01/2027 · punteggio 8  
-  https://www.obiettivoeuropa.com/bandi/fondazione-carifac-bando-arte
-- ⏰ **Contributo alla sperimentazione di progetti promossi dalle Pro Loco aven...** — Regione Lombardia — bandi politiche sociali (Regione) · date: 15/12/2026 · punteggio 8  
-  https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/politiche-sociali/terzo-settore-volontariato/pro-loco-lombarde-RLJ12026054525
-- ⏰ **Scadenza: 16 febbraio 2027 Aperto Bando Erasmus+ 2027: Azione chiave 2 – Cooperazione tra organizzazioni e istituzioni – Azioni Erasmus Mundus Educazione e istruzione Formazione e lavoro Enti pubblici** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 19/01/2027, 16/02/2027 · punteggio 8  
-  https://www.obiettivoeuropa.com/bandi/bando-erasmus-azione-chiave-2-cooperazione-tra-organizzazioni-e-istituzioni-azioni-erasmus-mundus
-- ⏰ **Scadenza: 14 gennaio 2027 Aperto Marche - Intervento SRG10: promozione dei prodotti di qualità Agricoltura e sviluppo rurale Alimentazione e nutrizione Fiere ed eventi Marketing e comunicazione Media ** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 14/01/2027, 28/01/2027 · punteggio 8  
-  https://www.obiettivoeuropa.com/bandi/marche-intervento-srg10-promozione-dei-prodotti-di-qualita
-- ⏰ **Bando “Fabbrica – Spazi Civici per la Gioventù”** — CSVnet — bandi attivi (34 a fine ott. 2026) (Aggregatore) · date: 18/12/2026 · punteggio 7  
-  https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/
-- ⏰ **Scadenza: 15 dicembre 2026 Aperto Toscana – Contributi per imprese di distribuzione e commercio al dettaglio di giornali: Toscana diffusa Editoria e informazione Media e informazione Supporto alle imp** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 15/12/2026, 27/01/2027, 12/02/2027 · punteggio 7  
-  https://www.obiettivoeuropa.com/bandi/toscana-contributi-per-imprese-di-distribuzione-e-commercio-al-dettaglio-di-giornali-toscana-diffusa
-- ⏰ **Scadenza: 31 dicembre 2026 Aperto Puglia - Avviso pubblico per la selezione di proposte progettuali finalizzate al mantenimento e al ripristino di specie e habitat localizzate nelle aree appartenenti ** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 31/12/2026 · punteggio 7  
-  https://www.obiettivoeuropa.com/bandi/puglia-avviso-pubblico-per-la-selezione-di-proposte-progettuali-finalizzate-al-mantenimento-e-al-ripristino-di-specie-e-habitat-localizzate-nelle-aree-appartenenti-ai-siti-natura-2000
-- ⏰ **Scadenza: Ad esaurimento Aperto Lazio - Avviso Pubblico per l'individuazione di soggetti interessati ad erogare interventi di formazione di base e trasversale nell'ambito di contratti di apprendistato** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 31/12/2026 · punteggio 7  
-  https://www.obiettivoeuropa.com/bandi/lazio-avviso-pubblico-per-lindividuazione-di-soggetti-interessati-ad-erogare-interventi-di-formazione-di-base-e-trasversale-nellambito-di-contratti-di-apprendistato-professionalizzante
-- ⏰ **Scadenza: 27 gennaio 2027 Aperto GAL Flaminia Cesano - Intervento SRD09 – azione C) “Investimenti non produttivi nelle aree rurali” Arte e Cultura Servizi Sviluppo e promozione territoriale Turismo En** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 27/01/2027, 12/02/2027 · punteggio 6  
-  https://www.obiettivoeuropa.com/bandi/gal-flaminia-cesano-intervento-srd09-azione-c-investimenti-non-produttivi-nelle-aree-rurali
-- ⏰ **Scadenza: 31 marzo 2027 Aperto Fondazione Pietro Pittini -Bando Internazionalizzazione Educazione e istruzione Internazionalizzazione Persone fisiche/Gruppi informali Bandi delle Fondazioni / altri en** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 27/01/2027, 12/02/2027, 31/03/2027 · punteggio 6  
-  https://www.obiettivoeuropa.com/bandi/fondazione-pietro-pittini-bando-internazionalizzazione
-- ⏰ **Scadenza: 3 dicembre 2026 Aperto Lombardia - Ri.Circo.Lo. Risorse Circolari in Lombardia per il sostegno alle PMI lombarde per lo sviluppo di azioni di economia circolare Ambiente e Sviluppo sostenibi** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 03/12/2026, 27/01/2027, 12/02/2027 · punteggio 6  
-  https://www.obiettivoeuropa.com/bandi/lombardia-ricircolo-risorse-circolari-in-lombardia-per-il-sostegno-alle-pmi-lombarde-per-lo-sviluppo-di-azioni-di-economia-circolare
-- ⏰ **Scadenza: 31 gennaio 2027 Aperto Eni Award - ENI for innovation Ambiente e Sviluppo sostenibile Formazione e lavoro Innovazione tecnologica, digitalizzazione, ICT Ricerca Scientifica Transizione digit** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 11/01/2027, 31/01/2027 · punteggio 4  
-  https://www.obiettivoeuropa.com/bandi/eni-award-riconoscimenti-allinnovazione
-- ⏰ **Scadenza: 29 gennaio 2027 Aperto Gal Antico Frignano e Appennino Reggiano - Reti viarie al servizio delle aree rurali Agricoltura e sviluppo rurale Enti pubblici Enti territoriali/Enti locali Bandi re** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/12/2026, 29/01/2027 · punteggio 4  
-  https://www.obiettivoeuropa.com/bandi/gal-antico-frignano-e-appennino-reggiano-reti-viarie-al-servizio-delle-aree-rurali
-- ⏰ **Scadenza: 19 gennaio 2027 Aperto Provincia autonoma di Bolzano - Interventi di educazione permanente per adulti Formazione e lavoro Organismi di formazione Bandi regionali / locali** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/12/2026, 19/01/2027, 29/01/2027 · punteggio 4  
-  https://www.obiettivoeuropa.com/bandi/provincia-autonoma-di-bolzano-interventi-di-educazione-permanente-per-adulti
-- ⏰ **Bando per l’anticipazione degli effetti sui territori delle trasformazioni geopolitiche, demografiche e tecnologiche** — Compagnia di San Paolo (Fondazione bancaria) · date: 01/03/2027 · punteggio 3  
-  https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/
-- ⏰ **Fondo Perduto CSR Basilicata 2023-2027 - SRG03 Partecipazione ai Regimi di qualità – Annualità 2026 Intervento SRG03 del Complemento regionale per lo Sviluppo Rurale (CSR) 2023-2027 della Regione Basi** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: 30/11/2026, 15/03/2027 · punteggio 3  
-  https://bandintelligence.it/bandi/csr-basilicata-2023-2027-srg03-partecipazione-ai-regimi-di-qualita-annualita-2026
-- ⏰ **Fondo Perduto Fondazione Carisbo - Emergenze Bando di Fondazione Carisbo. Fino a 10k € Scade 11 dic 2026** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: 30/11/2026 · punteggio 2  
-  https://bandintelligence.it/bandi/fondazione-carisbo-emergenze
-- ⏰ **Fondo Perduto CSR Abruzzo 2023-2027 - Bando Intervento SRB01 - Sostegno zone con svantaggi naturali montagna - Annualità 2027 Intervento SRB01 del Complemento regionale per lo Sviluppo Rurale (CSR) 20** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: 30/11/2026, 15/05/2027 · punteggio 2  
-  https://bandintelligence.it/bandi/csr-abruzzo-2023-2027-bando-intervento-srb01-sostegno-zone-con-svantaggi-naturali-montagna-annualita-2027
-- ⏰ **Fondo Perduto Bando CARNEVALI STORICI / 2026 – Assegnazione dei contributi di cui al D.M 4 aprile 2025, n. 111** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: 04/04/2025, 30/11/2026 · punteggio 2  
-  https://bandintelligence.it/bandi/bando-carnevali-storici-2026-assegnazione-dei-contributi-di-cui-al-dm-4-aprile-2025-n-111
-- ⏰ **Leva civica lombarda Senior: c'è tempo fino al 1° febbraio 2027** — CSV Lombardia — sede Milano (Aggregatore) · date: 01/02/2027 · punteggio 2  
-  https://www.csvlombardia.it/lombardia/post/leva-civica-lombarda-senior-ce-tempo-fino-al-1-febbraio-2027/
-- ⏰ **BANDO A SOSTEGNO DI PROGETTI DI VALORIZZAZIONE E PROMOZIONE DEI PRESEPI ...** — Regione Lombardia — Bandi e Servizi (tutti i bandi) (Regione) · date: 03/12/2026 · punteggio 2  
-  https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/cultura-turismo-sport/patrimonio-culturale/bando-sostegno-progetti-valorizzazione-promozione-presepi-tradizione-presepistica-lombarda-edizione-2026-2027-RLL12026057364
-- ⏰ **RI.CIRCO.LO. FILIERE PRIORITARIE - RISORSE CIRCOLARI IN LOMBARDIA PER I...** — Regione Lombardia — Bandi e Servizi (tutti i bandi) (Regione) · date: 03/12/2026 · punteggio 2  
-  https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/ambiente-territorio/gestione-rifiuti/ri-circo-filiere-prioritarie-risorse-circolari-lombardia-sostegno-pmi-lombarde-sviluppo-azioni-economia-circolare-edizione-dedicata-ad-alcune-filiere-prioritarie-RLT12026053863
-- ⏰ **Fondo Perduto CSR Puglia 2023-2027 - SRG06 SRG06 - LEADER - Sotto-intervento A - “Azioni di accompagnamento” Intervento SRG06 del Complemento regionale per lo Sviluppo Rurale (CSR) 2023-2027 della Reg** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: 30/11/2026 · punteggio 1  
-  https://bandintelligence.it/bandi/csr-puglia-2023-2027-srg06-srg06-leader-sotto-intervento-a-azioni-di-accompagnamento
-- ⏰ **Avviso pubblico riguardante il pagamento di compensazioni per mancati redditi dovuti all’interruzione obbligatoria continuativa delle attività di pesca dei gamberi di profondità** — Regione Siciliana — bandi (Regione) · date: 04/12/2026 · punteggio 1  
-  https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/avviso-pubblico-riguardante-pagamento-compensazioni-mancati-redditi-dovuti-all-interruzione-obbligatoria-continuativa-attivita-pesca-gamberi-profondita
-- ⏰ **Progetto “Interventi di manutenzione straordinaria su pista forestale in conglomerato bituminoso, ricadente all’interno del Demanio Forestale Regionale “Alto Simeto” -Distretto Forestale n.1 -Comune d** — Regione Siciliana — bandi (Regione) · date: 15/12/2026 · punteggio 1  
-  https://www.regione.sicilia.it/istituzioni/servizi-informativi/bandi/progetto-interventi-manutenzione-straordinaria-pista-forestale-conglomerato-bituminoso-ricadente-all-interno-demanio-forestale-regionale-alto-simeto-distretto
-- **Premio CEB per la coesione sociale – edizione 2027** — CSVnet — bandi con tema 'Inclusione sociale' (Aggregatore) · date: — · punteggio 7  
-  https://infobandi.csvnet.it/premio-ceb-per-la-coesione-sociale-edizione-2027/
-- **Bando Otto per Mille Valdese 2027: contributi fino a 20.000 euro per progetti sociali** — Innovazione Sociale — bandi e finanziamenti (Aggregatore) · date: — · punteggio 7  
-  https://innovazionesociale.org/index.php/14-bandi-e-finanziamenti/3031-bando-otto-per-mille-valdese-2027-contributi-fino-a-20-000-euro-per-progetti-sociali
-- **“Cultura che cura”: 300 mila euro per tre progetti che costruiscono benessere, inclusione e comunità** — Fondazione della Comunità Bergamasca (indirizzo corretto) (Fondazione di comunità) · date: — · punteggio 7  
-  https://www.fondazionebergamo.it/blog/cultura-che-cura-300-mila-euro-per-tre-progetti-che-costruiscono-benessere-inclusione-e-comunita/
-- **Corso di formazione regionale per caregiver familiari** — Regione Lazio — sociale e famiglie (Regione) · date: — · punteggio 6  
-  https://regione.lazio.it/notizie/sociale-famiglie/corso-formazione-caregiver-familiari
-- **131 progetti per migliorare la vita delle prsone con disabilità** — ACRI — fondazioni di origine bancaria (Aggregatore) · date: — · punteggio 5  
-  https://fondazioni.acri.it/2026/11/27/131-progetti-per-migliorare-la-vita-delle-prsone-con-disabilita/
-- **Ritiro gratuito gel igienizzante: avviso anche per enti del Terzo settore** — CSV Lombardia — sede Bergamo (Aggregatore) · date: — · punteggio 5  
-  https://www.csvlombardia.it/lombardia/post/ritiro-gratuito-gel-igienizzante-avviso-anche-per-enti-del-terzo-settore/
-- **Osservatorio Volontariato 2026: dono e agire gratuito** — Fondazione di Modena (Fondazione bancaria) · date: — · punteggio 4  
-  https://www.fondazionedimodena.it/news/osservatorio-volontariato-2026-dono-e-agire-gratuito/
-- **Disabilità e partecipazione: un convegno all’Università di Milano-Bicocca** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 4  
-  https://www.csvlombardia.it/milano/mi-per-approfondire/mi-per-approfondire-eventi/post/disabilita-e-partecipazione-un-convegno-alluniversita-di-milano-bicocca/
-- **Premio Edufin Index 2026/2027 | Donne che contano** — CSVnet — bandi con tema 'Inclusione sociale' (Aggregatore) · date: — · punteggio 4  
+- ⏰ **Scadenza: 29 gennaio 2027 Aperto Fondazione Cariparo - Bando Ricerca Pediatrica Ricerca Scientifica Salute e medicina Servizi sociali e socio-sanitari Persone fisiche/Gruppi informali Bandi delle Fond** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 29/01/2027, 02/02/2027, 12/02/2027 · punteggio 12  
+  https://www.obiettivoeuropa.com/bandi/fondazione-cariparo-bando-ricerca-pediatrica
+- ⏰ **Scadenza: 1 marzo 2027 Aperto Fondazione Compagnia di San Paolo - Bando per l’anticipazione degli effetti sui territori delle trasformazioni geopolitiche, demografiche e tecnologiche Aerospazio Econom** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 02/02/2027, 12/02/2027, 01/03/2027 · punteggio 12  
+  https://www.obiettivoeuropa.com/bandi/fondazione-compagnia-di-san-paolo-bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche
+- ⏰ **Scadenza: 9 marzo 2027 In uscita Erasmus+ 2027: Azione chiave 2 – Cooperazione tra organizzazioni e istituzioni – Partenariati su scala ridotta Ambiente e Sviluppo sostenibile Cooperazione Internazion** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 15/02/2027, 09/03/2027 · punteggio 12  
+  https://www.obiettivoeuropa.com/bandi/bando-erasmus-azione-chiave-2-cooperazione-tra-organizzazioni-e-istituzioni-partenariati-su-scala-ridotta
+- ⏰ **Scadenza: 12 maggio 2027 In uscita Erasmus+ 2027: Azione chiave 2 – Cooperazione tra organizzazioni e istituzioni – Sviluppo delle capacità nel campo dell’istruzione e formazione professionale Coopera** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 15/02/2027, 12/05/2027 · punteggio 12  
+  https://www.obiettivoeuropa.com/bandi/bando-erasmus-azione-chiave-2-cooperazione-tra-organizzazioni-e-istituzioni-sviluppo-delle-capacita-nel-campo-dellistruzione-e-formazione-professionale
+- ⏰ **Scadenza: 9 marzo 2027 In uscita Erasmus+ 2027: Azione chiave 2 – Cooperazione tra organizzazioni e istituzioni – Sviluppo di capacità nel campo dello sport Asilo e migrazione Cooperazione Internazion** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 15/02/2027, 09/03/2027 · punteggio 12  
+  https://www.obiettivoeuropa.com/bandi/bando-erasmus-azione-chiave-2-cooperazione-tra-organizzazioni-e-istituzioni-sviluppo-di-capacita-nel-campo-dello-sport
+- ⏰ **Contributi per progetti di utilità sociale – direttrici di intervento 2026** — CSVnet — bandi attivi (34 a fine ott. 2026) (Aggregatore) · date: 31/12/2026 · punteggio 11  
+  https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/
+- ⏰ **Scadenza: 12 febbraio 2027 Aperto Fondazione Forlì - Bando Sport Inclusione Sociale e Solidarietà Salute e medicina Sport Associazioni Sportive Dilettantistiche Enti no profit / Enti del Terzo Settore** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 12/02/2027, 25/02/2027, 02/03/2027 · punteggio 11  
+  https://www.obiettivoeuropa.com/bandi/fondazione-forli-bando-sport
+- ⏰ **Scadenza: 1 marzo 2027 Aperto Fondazione Puglia - Bando Abbattimento Barriere Architettoniche Inclusione Sociale e Solidarietà Superamento barriere archietettoniche Bandi delle Fondazioni / altri enti** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 30/01/2027, 01/03/2027 · punteggio 11  
+  https://www.obiettivoeuropa.com/bandi/fondazione-puglia-bando-abbattimento-barriere-architettoniche
+- ⏰ **Incentivi agli ETS per assunzione persone con disabilità under 35** — CSVnet — bandi attivi (34 a fine ott. 2026) (Aggregatore) · date: 31/12/2026 · punteggio 10  
+  https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/
+- ⏰ **Scadenza: 2 febbraio 2027 Aperto Fondazione Carit Cassa di Risparmio di Terni e Narni - Sostegno all'attività annuale delle Associazioni senza fine di lucro ed Enti Ecclesiastici Diritti e Cittadinanz** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 02/02/2027, 12/02/2027 · punteggio 10  
+  https://www.obiettivoeuropa.com/bandi/sostegno-attivita-annuale-delle-associazioni-senza-fine-di-lucro-ed-enti-ecclesiastici
+- ⏰ **Scadenza: 12 febbraio 2027 Aperto Fondazione Forlì - Bando Sport Inclusione Sociale e Solidarietà Salute e medicina Sport Associazioni Sportive Dilettantistiche Enti no profit / Enti del Terzo Settore** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 02/02/2027, 12/02/2027 · punteggio 10  
+  https://www.obiettivoeuropa.com/bandi/fondazione-forli-bando-sport
+- ⏰ **Scadenza: 2 febbraio 2027 Aperto Fondazione CR Firenze – Bando per la realizzazione di stagioni, produzioni ed eventi di spettacolo dal vivo Arte e Cultura Danza Festival e mostre Manifestazioni cultu** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 02/02/2027, 12/02/2027 · punteggio 10  
+  https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-bando-per-la-realizzazione-di-stagioni-produzioni-ed-eventi-di-spettacolo-dal-vivo-1
+- ⏰ **Scadenza: 15 febbraio 2027 Aperto Fondazione Caript - Sì … Geniale! Arte e Cultura Audiovisivi e Cinema Educazione e istruzione Istituti Scolastici Bandi delle Fondazioni / altri enti** — Obiettivo Europa — bandi delle fondazioni (Aggregatore) · date: 02/02/2027, 12/02/2027, 15/02/2027 · punteggio 10  
+  https://www.obiettivoeuropa.com/bandi/si-geniale
+- ⏰ **Scadenza: 2 marzo 2027 Aperto LIFE - Strumento per le comunità energetiche europee Cooperazione Internazionale Energie Rinnovabili Sviluppo e promozione territoriale Transizione energetica Enti no pro** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 15/02/2027, 02/03/2027 · punteggio 10  
+  https://www.obiettivoeuropa.com/bandi/life-strumento-per-le-comunita-energetiche-europee
+- ⏰ **Scadenza: 5 marzo 2027 Aperto Ministero del Lavoro e delle Politiche Sociali - D.I.Mo.R.E. Diritti e Cittadinanza Edilizia Inclusione Sociale e Solidarietà Enti pubblici Enti territoriali/Enti locali ** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 30/01/2027, 05/03/2027 · punteggio 10  
+  https://www.obiettivoeuropa.com/bandi/ministero-del-lavoro-e-delle-politiche-sociali-dimore
+- ⏰ **Leva civica lombarda senior** — Regione Lombardia — bandi politiche sociali (Regione) · date: 01/02/2027 · punteggio 9  
+  https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/politiche-sociali/terzo-settore-volontariato/leva-civica-lombarda-senior-RLJ12026053845
+- ⏰ **Scadenza: 1 febbraio 2027 Aperto Horizon Europe - ERDERA - Joint Transnational Call: Promuovere la ricerca collaborativa per malattie rare identificate di recente Cooperazione Internazionale Ricerca S** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 01/02/2027, 15/02/2027 · punteggio 9  
+  https://www.obiettivoeuropa.com/bandi/horizon-europe-erdera-joint-transnational-call-promuovere-la-ricerca-collaborativa-per-malattie-rare-identificate-di-recente
+- ⏰ **Scadenza: 30 gennaio 2027 Aperto Lucana Film Commission - Avviso pubblico contributi a sostegno di festival e rassegne cinematografiche Audiovisivi e Cinema Festival e mostre Enti no profit / Enti del** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 30/01/2027 · punteggio 9  
+  https://www.obiettivoeuropa.com/bandi/lucana-film-commission-avviso-pubblico-contributi-a-sostegno-di-festival-e-rassegne-cinematografiche
+- ⏰ **Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo** — CSVnet — bandi attivi (34 a fine ott. 2026) (Aggregatore) · date: 31/12/2026 · punteggio 8  
+  https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/
+- ⏰ **Welfare, primo semestre** — Fondazione CR Firenze (Fondazione bancaria) · date: 12/02/2027 · punteggio 8  
+  https://fondazionecrfirenze.it/bandi/welfare/
+- ⏰ **Welfare, primo semestre** — Fondazione CR Firenze — bandi (Fondazione bancaria) · date: 12/02/2027 · punteggio 8  
+  https://fondazionecrfirenze.it/bandi/welfare/
+- ⏰ **Scadenza: 30 gennaio 2027 Aperto Lucana Film Commission - Avviso pubblico “GAME" Manifestazioni culturali Enti no profit / Enti del Terzo Settore Bandi delle Fondazioni / altri enti** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 30/01/2027 · punteggio 8  
+  https://www.obiettivoeuropa.com/bandi/lucana-film-commission-avviso-pubblico-game
+- ⏰ **Scadenza: 30 gennaio 2027 Aperto Lucana Film Commission - Cortometraggi a Contenuto Sociale Audiovisivi e Cinema Enti no profit / Enti del Terzo Settore Imprese Bandi delle Fondazioni / altri enti** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 30/01/2027 · punteggio 8  
+  https://www.obiettivoeuropa.com/bandi/lucana-film-commission-cortometraggi-a-contenuto-sociale
+- ⏰ **Scadenza: 9 dicembre 2026 Aperto Sardegna - Avviso pubblico per la presentazione di percorsi di Istruzione e Formazione Professionale (IeFP) in Sistema Duale per il conseguimento della Qualifica profe** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 09/12/2026, 30/01/2027 · punteggio 8  
+  https://www.obiettivoeuropa.com/bandi/sardegna-avviso-pubblico-per-la-presentazione-di-percorsi-di-istruzione-e-formazione-professionale-iefp-in-sistema-duale-per-il-conseguimento-della-qualifica-professionale
+- ⏰ **Scadenza: 15 dicembre 2026 Aperto Umbria - Intervento settoriale vitivinicolo inerente ad azioni volte ad accrescere la reputazione dei vigneti italiani promuovendo il turismo enologico nelle regioni ** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 15/12/2026, 30/01/2027 · punteggio 8  
+  https://www.obiettivoeuropa.com/bandi/umbria-intervento-settoriale-vitivinicolo-inerente-ad-azioni-volte-ad-accrescere-la-reputazione-dei-vigneti-italiani-promuovendo-il-turismo-enologico-nelle-regioni-di-produzione
+- ⏰ **Scadenza: 9 dicembre 2026 Aperto Sicilia - Avvisi pubblici per il ristoro dei maggiori costi del carburante nel trasporto pubblico non di linea autobus con conducente, NCC autovetture e taxi Supporto ** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 09/12/2026, 30/01/2027 · punteggio 8  
+  https://www.obiettivoeuropa.com/bandi/sicilia-avvisi-pubblici-per-il-ristoro-dei-maggiori-costi-del-carburante-nel-trasporto-pubblico-non-di-linea-autobus-con-conducente-ncc-autovetture-e-taxi
+- ⏰ **Iniziative in cofinanziamento per l’inclusione digitale – Regolamento 2026** — CSVnet — bandi attivi (34 a fine ott. 2026) (Aggregatore) · date: 31/12/2026 · punteggio 7  
+  https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/
+- ⏰ **Scadenza: 31 gennaio 2027 Aperto Toscana – Finanziamento di progetti ed iniziative in materia di tutela e valorizzazione del patrimonio storico, politico e culturale dell’antifascismo e della Resisten** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 31/01/2027 · punteggio 7  
+  https://www.obiettivoeuropa.com/bandi/toscana-finanziamento-di-progetti-ed-iniziative-in-materia-di-tutela-e-valorizzazione-del-patrimonio-storico-politico-e-culturale-dellantifascismo-e-della-resistenza
+- ⏰ **Scadenza: 25 febbraio 2027 Aperto Veneto - Bando VET Innovation Educazione e istruzione Formazione e lavoro Inclusione Sociale e Solidarietà Innovazione tecnologica, digitalizzazione, ICT Organismi di** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 25/02/2027, 02/03/2027 · punteggio 7  
+  https://www.obiettivoeuropa.com/bandi/veneto-bando-vet-innovation
+- ⏰ **Scadenza: 2 febbraio 2027 Aperto Fondazione CR Firenze – Bando per la realizzazione di stagioni, produzioni ed eventi di spettacolo dal vivo Arte e Cultura Danza Festival e mostre Manifestazioni cultu** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 02/02/2027, 25/02/2027, 02/03/2027 · punteggio 7  
+  https://www.obiettivoeuropa.com/bandi/fondazione-cr-firenze-bando-per-la-realizzazione-di-stagioni-produzioni-ed-eventi-di-spettacolo-dal-vivo-1
+- ⏰ **Bando strutture residenziali per detenuti adulti anche per il Terzo settore** — CSV Lombardia — bandi per le organizzazioni (Aggregatore) · date: 30/12/2026 · punteggio 6  
+  https://www.csvlombardia.it/lombardia/post/bando-strutture-residenziali-per-detenuti-adulti-anche-per-il-terzo-settore/
+- ⏰ **Scadenza: 22 novembre 2027 Aperto Lombardia - Contributi per iniziative e manifestazioni di rilievo regionale Arte e Cultura Sport Supporto alle imprese Sviluppo e promozione territoriale Turismo Asso** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 22/11/2027 · punteggio 6  
+  https://www.obiettivoeuropa.com/bandi/lombardia-contributi-per-iniziative-e-manifestazioni-di-rilievo-regionale
+- ⏰ **Scadenza: 31 gennaio 2027 Aperto GAL Alta Umbria - Azioni di valorizzazione delle risorse produttive e culturali dell’Alta Umbria Agricoltura e sviluppo rurale Ambiente e Sviluppo sostenibile Arte e C** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 10/12/2026, 31/01/2027, 03/03/2027 · punteggio 6  
+  https://www.obiettivoeuropa.com/bandi/gal-alta-umbria-azioni-di-valorizzazione-delle-risorse-produttive-e-culturali-dellalta-umbria-1
+- ⏰ **Scadenza: 18 dicembre 2026 Aperto DG Cinema e Audiovisivo - Bando contributi selettivi opere cinematografiche in regime di coproduzione o di compartecipazione internazionale minoritaria Arte e Cultura** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 10/12/2026, 18/12/2026, 03/03/2027 · punteggio 6  
+  https://www.obiettivoeuropa.com/bandi/dg-cinema-e-audiovisivo-bando-contributi-selettivi-opere-cinematografiche-in-regime-di-coproduzione-o-di-compartecipazione-internazionale-minoritaria
+- ⏰ **Scadenza: 30 aprile 2027 Aperto CREA - Culture Moves Europe: bando per la mobilità individuale di artisti e professionisti della cultura Arte e Cultura Audiovisivi e Cinema Formazione e lavoro Inclusi** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 01/02/2027, 16/02/2027, 30/04/2027 · punteggio 6  
+  https://www.obiettivoeuropa.com/bandi/crea-culture-moves-europe-bando-per-la-mobilita-individuale-di-artisti-e-professionisti-della-cultura
+- ⏰ **Premio Edufin Index 2026/2027 | Donne che contano** — CSVnet — bandi attivi (34 a fine ott. 2026) (Aggregatore) · date: 20/12/2026 · punteggio 5  
   https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/
-- **Imprendo CineRiuso: 15 progetti per trasformare il riuso in nuove imprese sostenibili** — Innovazione Sociale — bandi e finanziamenti (Aggregatore) · date: — · punteggio 4  
-  https://innovazionesociale.org/index.php/14-bandi-e-finanziamenti/3030-imprendo-cineriuso-15-progetti-per-trasformare-il-riuso-in-nuove-imprese-sostenibili
-- **INSIEMI – Laboratorio Giovani: Fondazione Cariparo dà spazio alle nuove generazioni** — ACRI — fondazioni di origine bancaria (Aggregatore) · date: — · punteggio 2  
-  https://fondazioni.acri.it/2026/11/25/insiemi-laboratorio-giovani-fondazione-cariparo-da-spazio-alle-nuove-generazioni/
-- **DisFestival 2026: con Fondazione CRT, Torino cambia prospettiva sulla disabilità** — Fondazione CRT (Fondazione bancaria) · date: — · punteggio 2  
-  https://www.fondazionecrt.it/disfestival-2026-con-fondazione-crt-torino-cambia-prospettiva-sulla-disabilita/
-- **Avvisi 71 e 72: 1,6 milioni di euro per innovare la formazione nel credito cooperativo e nell’economia sociale** — Foncoop — avvisi (Capacity building) · date: — · punteggio 2  
-  https://www.foncoop.coop/avvisi-71-72-skilltransition-skilldesign/
-- **Come progettare eventi davvero accessibili** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 2  
-  https://www.csvlombardia.it/milano/post/come-progettare-eventi-davvero-accessibili/
-- **A San Giovanni Bianco apre il primo Caffè Sociale Plus della Valle Brembana** — CSV Lombardia — sede Bergamo (Aggregatore) · date: — · punteggio 2  
-  https://www.csvlombardia.it/bergamo/post/a-san-giovanni-bianco-apre-il-primo-caffe-sociale-plus-della-valle-brembana/
-- **Codice del Terzo Settore: facciamo il punto. A Sarezzo una serata di confronto sulla riforma** — CSV Lombardia — sede Brescia (Aggregatore) · date: — · punteggio 2  
-  https://www.csvlombardia.it/lombardia/post/codice-del-terzo-settore-facciamo-il-punto-a-sarezzo-una-serata-di-confronto-sulla-riforma/
-- **AFRICUP 2026, presentato il torneo nato nell'ambito del Progetto O.A.S.I. Lazio** — Regione Lazio — sociale e famiglie (Regione) · date: — · punteggio 2  
-  https://regione.lazio.it/notizie/AFRICUP-2026-presentato-torneo-nato-ambito-Progetto-OASI-Lazio
-- **44° Torino Film Festival: a Margarethe von Trotta il Premio speciale Fondazione CRT** — Fondazione CRT (Fondazione bancaria) · date: — · punteggio 1  
-  https://www.fondazionecrt.it/44-torino-film-festival-a-margarethe-von-trotta-il-premio-speciale-fondazione-crt/
-- **Persona Voci dalla città** — Fondazione di Modena (Fondazione bancaria) · date: — · punteggio 1  
-  https://www.fondazionedimodena.it/progetti/voci-dalla-citta/
-- **Vai all’Avviso 71 SkillTransition** — Foncoop — avvisi (Capacity building) · date: — · punteggio 1  
-  https://www.foncoop.coop/avvisi-speciali/avviso-71-skilltransition/
-- **Vai all’Avviso 72 SkillDesign** — Foncoop — avvisi (Capacity building) · date: — · punteggio 1  
-  https://www.foncoop.coop/avvisi-speciali/avviso-72-skilldesign/
-- **Siamo alla ricerca di una figura dedicata al lavoro di rete e all’accompagnamento dei progetti territoriali** — Fondazione della Comunità Bergamasca (indirizzo corretto) (Fondazione di comunità) · date: — · punteggio 1  
-  https://www.fondazionebergamo.it/blog/figura-dedicata-al-lavoro-di-rete-e-allaccompagnamento-dei-progetti-territoriali/
+- ⏰ **Scadenza: 31 dicembre 2026 Aperto Toscana - Voucher per iscrizione a master di I e II livello 2026-2027 Educazione e istruzione Inclusione Sociale e Solidarietà Persone fisiche/Gruppi informali Bandi ** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 31/12/2026 · punteggio 5  
+  https://www.obiettivoeuropa.com/bandi/toscana-voucher-per-iscrizione-a-master-di-i-e-ii-livello
+- ⏰ **Bando “Natura di prossimità”** — CSVnet — bandi attivi (34 a fine ott. 2026) (Aggregatore) · date: 23/12/2026 · punteggio 4  
+  https://infobandi.csvnet.it/bando-natura-di-prossimita/
+- ⏰ **Scadenza: 15 gennaio 2027 Aperto Campania - Avviso pubblico per la realizzazione di cortometraggi di sensibilizzazione su tematiche sociali Bandi regionali / locali** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 15/01/2027, 25/02/2027, 02/03/2027 · punteggio 4  
+  https://www.obiettivoeuropa.com/bandi/campania-avviso-pubblico-per-la-realizzazione-di-cortometraggi-di-sensibilizzazione-su-tematiche-sociali
+- ⏰ **Scadenza: 15 febbraio 2027 Aperto Fondazione Caript - Sì … Geniale! Arte e Cultura Audiovisivi e Cinema Educazione e istruzione Istituti Scolastici Bandi delle Fondazioni / altri enti** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 15/02/2027 · punteggio 4  
+  https://www.obiettivoeuropa.com/bandi/si-geniale
+- ⏰ **Scadenza: 29 gennaio 2027 Aperto Fondazione Cariparo - Bando Ricerca Pediatrica Ricerca Scientifica Salute e medicina Servizi sociali e socio-sanitari Persone fisiche/Gruppi informali Bandi delle Fond** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 15/02/2027 · punteggio 4  
+  https://www.obiettivoeuropa.com/bandi/fondazione-cariparo-bando-ricerca-pediatrica
+- ⏰ **Patrocini Attività Culturali** — Fondazione CR Firenze (Fondazione bancaria) · date: 11/01/2027 · punteggio 3  
+  https://fondazionecrfirenze.it/bandi/patrocini-attivita-culturali/
+- ⏰ **Attività artistiche e culturali** — Fondazione CR Firenze (Fondazione bancaria) · date: 02/02/2027 · punteggio 3  
+  https://fondazionecrfirenze.it/bandi/attivita-artistiche-culturali/
+- ⏰ **Patrocini Attività Culturali** — Fondazione CR Firenze — bandi (Fondazione bancaria) · date: 11/01/2027 · punteggio 3  
+  https://fondazionecrfirenze.it/bandi/patrocini-attivita-culturali/
+- ⏰ **Attività artistiche e culturali** — Fondazione CR Firenze — bandi (Fondazione bancaria) · date: 02/02/2027 · punteggio 3  
+  https://fondazionecrfirenze.it/bandi/attivita-artistiche-culturali/
+- ⏰ **Scadenza: 16 gennaio 2027 Aperto Toscana - Interventi a favore della tartuficoltura Agricoltura e sviluppo rurale Alimentazione e nutrizione Ambiente e Sviluppo sostenibile Associazioni Bandi regional** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 16/01/2027, 25/02/2027, 02/03/2027 · punteggio 3  
+  https://www.obiettivoeuropa.com/bandi/toscana-interventi-a-favore-della-tartuficoltura
+- ⏰ **Scadenza: 26 gennaio 2027 Aperto Toscana - Bando per la concessione di sovvenzioni per la produzione di opere cinematografiche e audiovisive Arte e Cultura Audiovisivi e Cinema Competitività imprese S** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 26/01/2027, 25/02/2027, 02/03/2027 · punteggio 3  
+  https://www.obiettivoeuropa.com/bandi/toscana-bando-per-la-concessione-di-sovvenzioni-per-la-produzione-di-opere-cinematografiche-e-audiovisive
+- ⏰ **Scadenza: 2 marzo 2027 Aperto Toscana - Contributi per interventi di tutela della natura e della biodiversità Ambiente e Sviluppo sostenibile Biodiversità Ristrutturazione, recupero, riqualificazione ** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 25/02/2027, 02/03/2027 · punteggio 3  
+  https://www.obiettivoeuropa.com/bandi/toscana-contributi-per-interventi-di-tutela-della-natura-e-della-biodiversita
+- ⏰ **Scadenza: 29 gennaio 2027 Aperto Friuli - Venezia Giulia - Bonus per il refitting e la demolizione di unità da diporto Sviluppo e promozione territoriale Turismo Enti territoriali/Enti locali Imprese ** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 29/01/2027, 31/01/2027, 28/02/2027 · punteggio 3  
+  https://www.obiettivoeuropa.com/bandi/friuli-venezia-giulia-bonus-per-il-refitting-e-la-demolizione-di-unita-da-diporto
+- ⏰ **Fondo Perduto Fondazione MPS - Let’s Art! 2026-2027 Bando di Fondazione MPS. Domande entro il 25/01/2027. Scade 25 gen 2027** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: 25/01/2027 · punteggio 3  
+  https://bandintelligence.it/bandi/fondazione-mps-lets-art-2026-2027
+- ⏰ **Bando Progetti Esemplari** — Regione Lombardia — Bandi e Servizi (tutti i bandi) (Regione) · date: 26/01/2027 · punteggio 3  
+  https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/ambiente-territorio/governo-acque/bando-progetti-esemplari-RLV12026057283
+- ⏰ **Edizione 2026/2027 del Bando contributi per abbonamenti al trasporto pubblico locale (TPL) Il 22.12.2026 si apre il “Bando TPL 2026/2027” per il rilascio di voucher utilizzabili sull’abbonamento annua** — Regione Veneto (home) (Regione) · date: 22/12/2026 · punteggio 2  
+  https://www.regione.veneto.it/web/guest/article-detail?articleId=14448845
+- ⏰ **Scadenza: 23 dicembre 2026 Aperto Calabria - Intervento SRE01. Bando per il primo insediamento di giovani in agricoltura Agricoltura e sviluppo rurale Formazione e lavoro Sviluppo e promozione territo** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 23/12/2026 · punteggio 2  
+  https://www.obiettivoeuropa.com/bandi/calabria-intervento-sre01-bando-per-il-primo-insediamento-di-giovani-in-agricoltura
+- ⏰ **Scadenza: 31 gennaio 2027 Aperto Eni Award - ENI for innovation Ambiente e Sviluppo sostenibile Formazione e lavoro Innovazione tecnologica, digitalizzazione, ICT Ricerca Scientifica Transizione digit** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 10/12/2026, 31/01/2027, 03/03/2027 · punteggio 2  
+  https://www.obiettivoeuropa.com/bandi/eni-award-riconoscimenti-allinnovazione
+- ⏰ **Scadenza: 28 gennaio 2027 Aperto DG Creatività Contemporanea - Cultura nei piccoli comuni Arte e Cultura Festival e mostre Fiere ed eventi Formazione e lavoro Innovazione tecnologica, digitalizzazione** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 10/12/2026, 28/01/2027, 03/03/2027 · punteggio 2  
+  https://www.obiettivoeuropa.com/bandi/dg-creativita-contemporanea-cultura-nei-piccoli-comuni
+- ⏰ **Leva civica lombarda Senior: c'è tempo fino al 1° febbraio 2027** — CSV Lombardia — sede Pavia (Aggregatore) · date: 01/02/2027 · punteggio 2  
+  https://www.csvlombardia.it/lombardia/post/leva-civica-lombarda-senior-ce-tempo-fino-al-1-febbraio-2027/
+- ⏰ **Percorsi di Istruzione e Formazione Professionale (IeFP ) III anno - ann...** — Regione Lombardia — Bandi e Servizi (tutti i bandi) (Regione) · date: 22/04/2027 · punteggio 2  
+  https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/istruzione-formazione-lavoro/formazione-professionale/percorsi-istruzione-formazione-professionale-iefp-iii-anno-anno-formativo-2026-2027-pr-fse-2021-2027-RLW12025050944
+- ⏰ **Si apre il 7 dicembre il nuovo Bando Auto 2026 Il 07.12.2026 alle ore 10:00 apre il nuovo “Bando Auto 2026” finalizzato ad incentivare la sostituzione dei veicoli più inquinanti con mezzi a basso impa** — Regione Veneto (home) (Regione) · date: 07/12/2026 · punteggio 1  
+  https://www.regione.veneto.it/web/guest/article-detail?articleId=14448752
+- ⏰ **Bando per la trasformazione dell'alimentazione di veicoli inquinanti. Apertura a febbraio 2027 Il 15.02.2027 dalle ore 10:00 sarà possibile fare domanda per partecipare al “Bando Trasformazioni 2027” ** — Regione Veneto (home) (Regione) · date: 15/02/2027 · punteggio 1  
+  https://www.regione.veneto.it/web/guest/article-detail?articleId=14448828
+- ⏰ **Scadenza: 15 marzo 2027 Aperto Puglia Sounds Producers Arte e Cultura Audiovisivi e Cinema Innovazione tecnologica, digitalizzazione, ICT Media e informazione Sviluppo e promozione territoriale Impres** — Obiettivo Europa — tutti i bandi aperti (10 pagine) (Aggregatore) · date: 15/03/2027 · punteggio 1  
+  https://www.obiettivoeuropa.com/bandi/puglia-sounds-producers
+- ⏰ **Fondo Perduto Compagnia di San Paolo - Bando per l’anticipazione degli effetti sui territori delle trasformazioni geopolitiche, demografiche e tecnologiche Bando di Compagnia di San Paolo. Domande ent** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: 01/03/2027 · punteggio 1  
+  https://bandintelligence.it/bandi/compagnia-di-san-paolo-bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche
+- ⏰ **Fondo Perduto CSR Abruzzo 2023-2027 - Bando SRA19 - Riduzione impiego fitofarmaci - Campagna 2027 Intervento SRA19 del Complemento regionale per lo Sviluppo Rurale (CSR) 2023-2027 della Regione Abruzz** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: 15/05/2027 · punteggio 1  
+  https://bandintelligence.it/bandi/csr-abruzzo-2023-2027-bando-sra19-riduzione-impiego-fitofarmaci-campagna-2027
+- **Bando Volontariato 2026** — CSVnet — bandi con tema 'Inclusione sociale' (Aggregatore) · date: — · punteggio 8  
+  https://infobandi.csvnet.it/bando-volontariato-2026/
+- **KA1 – Mobilità nel settore della Gioventù – 1^ scadenza** — CSVnet — bandi con tema 'Inclusione sociale' (Aggregatore) · date: — · punteggio 7  
+  https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5/
+- **“CAROVANE”, per consolidare i patti educativi nella provincia di Siena** — ACRI — fondazioni di origine bancaria (Aggregatore) · date: — · punteggio 6  
+  https://fondazioni.acri.it/2026/12/07/carovane-per-consolidare-i-patti-educativi-nella-provincia-di-siena/
+- **Buoni servizio, pubblicato il bando per la non autosufficienza 2027** — Regione Lazio — sociale e famiglie (Regione) · date: — · punteggio 5  
+  https://regione.lazio.it/notizie/bando-non-autosufficienza-2027
+- **Scopri di più** — Fondazione Cariplo — bandi (Fondazione bancaria) · date: — · punteggio 4  
+  https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio/
+- **Fondo Perduto Bando TEATRO URBANO, SOCIALE e DI STRADA / 2027 – Apertura della modulistica online per la presentazione delle domande di contributo Scade 31 gen 2027** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: — · punteggio 4  
+  https://bandintelligence.it/bandi/bando-teatro-urbano-sociale-e-di-strada-2027-apertura-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo
+- **Modena Capitale italiana del volontariato 2026: un anno di partecipazione e nuove alleanze** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 4  
+  https://www.csvlombardia.it/milano/post/modena-capitale-italiana-del-volontariato-2026-un-anno-di-partecipazione-e-nuove-alleanze/
+- **Dalle piazze ai pixel: l’impatto del volontariato online sulle comunità** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 4  
+  https://www.csvlombardia.it/milano/post/dalle-piazze-ai-pixel-limpatto-del-volontariato-online-sulle-comunita-2/
+- **Quando l’infrastruttura diventa comunità** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 4  
+  https://www.csvlombardia.it/milano/post/quando-linfrastruttura-diventa-comunita/
+- **Webinar: “Organizzare e valorizzare la gestione di un Ente di Terzo Settore”** — CSV Lombardia — sede Monza e Brianza (Aggregatore) · date: — · punteggio 4  
+  https://www.csvlombardia.it/lombardia/post/webinar-organizzare-e-valorizzare-la-gestione-di-un-ente-di-terzo-settore/
+- **Webinar: “Organizzare e valorizzare la gestione di un Ente di Terzo Settore”** — CSV Lombardia — sede Pavia (Aggregatore) · date: — · punteggio 4  
+  https://www.csvlombardia.it/lombardia/post/webinar-organizzare-e-valorizzare-la-gestione-di-un-ente-di-terzo-settore/
+- **Webinar: “Organizzare e valorizzare la gestione di un Ente di Terzo Settore”** — CSV Lombardia — sede Sondrio (Aggregatore) · date: — · punteggio 4  
+  https://www.csvlombardia.it/lombardia/post/webinar-organizzare-e-valorizzare-la-gestione-di-un-ente-di-terzo-settore/
+- **Premio DEDALO, valorizzare e diffondere le buone pratiche per contrastare il fenomeno NEET** — Innovazione Sociale — bandi e finanziamenti (Aggregatore) · date: — · punteggio 4  
+  https://innovazionesociale.org/index.php/14-bandi-e-finanziamenti/3041-premio-dedalo-valorizzare-e-diffondere-le-buone-pratiche-per-contrastare-il-fenomeno-neet
+- **Cultura e sviluppo dei territori: torna il bando per i piccoli comuni** — Innovazione Sociale — bandi e finanziamenti (Aggregatore) · date: — · punteggio 4  
+  https://innovazionesociale.org/index.php/14-bandi-e-finanziamenti/3038-cultura-e-sviluppo-dei-territori-torna-il-bando-per-i-piccoli-comuni
+- **Cybersicurezza, 11,5 milioni di euro per le PMI con la seconda call SECURE** — Innovazione Sociale — bandi e finanziamenti (Aggregatore) · date: — · punteggio 4  
+  https://innovazionesociale.org/index.php/14-bandi-e-finanziamenti/3037-cybersicurezza-11-5-milioni-di-euro-per-le-pmi-con-la-seconda-call-secure
+- **Fabbrica – Spazi Civici per la Gioventù: 27 milioni per progetti dedicati ai giovani** — Innovazione Sociale — bandi e finanziamenti (Aggregatore) · date: — · punteggio 4  
+  https://innovazionesociale.org/index.php/14-bandi-e-finanziamenti/3036-fabbrica-spazi-civici-per-la-gioventu-27-milioni-per-progetti-dedicati-ai-giovani
+- **Modena Capitale Italiana del Volontariato: il 5 dicembre la cerimonia di chiusura** — Fondazione di Modena (Fondazione bancaria) · date: — · punteggio 3  
+  https://www.fondazionedimodena.it/news/modena-capitale-italiana-del-volontariato-il-5-dicembre-la-cerimonia-di-chiusura/
+- **Avviso 72 SkillDesign: progettare, sperimentare e condividere la formazione** — Foncoop — avvisi (Capacity building) · date: — · punteggio 3  
+  https://www.foncoop.coop/avviso-72-skilldesign-formazione-economia-sociale/
+- **D.I.Mo.R.E., 278,5 milioni di euro per soluzioni abitative inclusive e accessibili** — Innovazione Sociale — bandi e finanziamenti (Aggregatore) · date: — · punteggio 3  
+  https://innovazionesociale.org/index.php/14-bandi-e-finanziamenti/3040-d-i-mo-r-e-278-5-milioni-di-euro-per-soluzioni-abitative-inclusive-e-accessibili
+- **Scopri di più** — Fondazione Cariplo — bandi (Fondazione bancaria) · date: — · punteggio 2  
+  https://www.fondazionecariplo.it/bando/erdera-joint-transnational-call-2027/
+- **TRAME | Il Grande Spedale** — Fondazione di Modena (Fondazione bancaria) · date: — · punteggio 2  
+  https://www.fondazionedimodena.it/news/trame-il-grande-spedale-2/
+- **Fondo Perduto Avviso pubblico per la presentazione di proposte per progetti volti a rispondere alla situazione in Palestina Fino a 100k € Scade 17 dic 2026** — BandIntelligence — bandi per enti del Terzo Settore (Aggregatore) · date: — · punteggio 2  
+  https://bandintelligence.it/bandi/avviso-pubblico-per-la-presentazione-di-proposte-per-progetti-volti-a-rispondere-alla-situazione-in-palestina
+- **Il volontariato per lo sviluppo sostenibile** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 2  
+  https://www.csvlombardia.it/milano/post/il-volontariato-per-lo-sviluppo-sostenibile/
+- **CSVnet a New York per la cerimonia conclusiva dell’Anno internazionale del volontariato 2026** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 2  
+  https://www.csvlombardia.it/milano/post/csvnet-a-new-york-per-la-cerimonia-conclusiva-dellanno-internazionale-del-volontariato-2026/
+- **Volontariato in lieve ripresa, ma l'impegno continuativo perde terreno** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 2  
+  https://www.csvlombardia.it/milano/post/volontariato-in-lieve-ripresa-ma-limpegno-continuativo-perde-terreno/
+- **Il volontariato visto dall’Onu: il bilancio dell’Anno** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 2  
+  https://www.csvlombardia.it/milano/post/il-volontariato-visto-dallonu-il-bilancio-dellanno/
+- **"A Tempo": la cultura che entra nei luoghi di cura** — CSV Lombardia — sede Milano (Aggregatore) · date: — · punteggio 2  
+  https://www.csvlombardia.it/milano/post/a-tempo-la-cultura-che-entra-nei-luoghi-di-cura/
+- **Lunedì 8 dicembre e martedì 9 dicembre la sede di CSV Bergamo ETS chiusa per ponte** — CSV Lombardia — sede Bergamo (Aggregatore) · date: — · punteggio 2  
+  https://www.csvlombardia.it/bergamo/post/lunedi-8-dicembre-e-martedi-9-dicembre-la-sede-di-csv-bergamo-ets-chiusa-per-ponte/
+- **Runts: ordini e collegi professionali restano fuori dal Terzo settore** — CSV Lombardia — sede Monza e Brianza (Aggregatore) · date: — · punteggio 2  
+  https://www.csvlombardia.it/lombardia/post/runts-ordini-e-collegi-professionali-restano-fuori-dal-terzo-settore/
+- **Regala tempo: le proposte di volontariato per dicembre (e oltre) in provincia di Pavia** — CSV Lombardia — sede Pavia (Aggregatore) · date: — · punteggio 2  
+  https://www.csvlombardia.it/pavia/post/regala-tempo-le-proposte-di-volontariato-per-dicembre-e-oltre-in-provincia-di-pavia/
+- **Guide al museo, animazione nei centri estivi, fine settimana di autonomia e un chiosco da gestire: in Valle Brembana l’inclusione è giovane** — Fondazione della Comunità Bergamasca (indirizzo corretto) (Fondazione di comunità) · date: — · punteggio 2  
+  https://www.fondazionebergamo.it/blog/guide-al-museo-animazione-nei-centri-estivi-fine-settimana-di-autonomia-e-un-chiosco-da-gestire-in-valle-brembana-linclusione-e-giovane/
+- **Avviso 71 SkillTransition: nuovi modelli di apprendimento per il Credito Cooperativo** — Foncoop — avvisi (Capacity building) · date: — · punteggio 1  
+  https://www.foncoop.coop/avviso-71-skilltransition-credito-cooperativo/
+- **Bando 9/2026 - Sostegno attività annuale delle associazioni senza fine di lucro ed enti ecclesiastici** — Fondazione Carit Terni — bandi in corso (Fondazione bancaria) · date: — · punteggio 1  
+  https://www.fondazionecarit.it/bando-92026-sostegno-attività-annuale-delle-associazioni-senza-fine-di-lucro-ed-enti-ecclesiastici
+- **Dicembre 2026: le principali scadenze per gli enti non profit** — CSV Lombardia — sede Bergamo (Aggregatore) · date: — · punteggio 1  
+  https://www.csvlombardia.it/milano/mi-per-le-organizzazioni/mi-per-le-organizzazioni-notizie/post/dicembre-2026-le-principali-scadenze-per-gli-enti-non-profit/
+- **Dicembre 2026: le principali scadenze per gli enti non profit** — CSV Lombardia — sede Monza e Brianza (Aggregatore) · date: — · punteggio 1  
+  https://www.csvlombardia.it/milano/mi-per-le-organizzazioni/mi-per-le-organizzazioni-notizie/post/dicembre-2026-le-principali-scadenze-per-gli-enti-non-profit/
+- **Dicembre 2026: le principali scadenze per gli enti non profit** — CSV Lombardia — sede Pavia (Aggregatore) · date: — · punteggio 1  
+  https://www.csvlombardia.it/milano/mi-per-le-organizzazioni/mi-per-le-organizzazioni-notizie/post/dicembre-2026-le-principali-scadenze-per-gli-enti-non-profit/
+- **Dicembre 2026: le principali scadenze per gli enti non profit** — CSV Lombardia — sede Sondrio (Aggregatore) · date: — · punteggio 1  
+  https://www.csvlombardia.it/milano/mi-per-le-organizzazioni/mi-per-le-organizzazioni-notizie/post/dicembre-2026-le-principali-scadenze-per-gli-enti-non-profit/
+- **Bando Voucher di Accelerazione II Edizione** — Regione Lombardia — Bandi e Servizi (tutti i bandi) (Regione) · date: — · punteggio 1  
+  https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/attivita-produttive-imprese/imprese-moda-design/bando-voucher-accelerazione-ii-edizione-RLP12026057143
 
 ## Pagine già note ma modificate
 
 - CSVnet — bandi attivi (34 a fine ott. 2026) — https://infobandi.csvnet.it/home/bandi-attivi/
+- CSV Lombardia — bandi per le organizzazioni — https://www.csvlombardia.it/category/lombardia/per-le-organizzazioni/per-le-organizzazioni-bandi/
 - ACRI — fondazioni di origine bancaria — https://fondazioni.acri.it/
 - Obiettivo Europa — bandi delle fondazioni — https://www.obiettivoeuropa.com/bandi/aperti/tipo/bandi-delle-fondazioni-altri-enti/pagina/1/
-- Fondazione CRT — https://www.fondazionecrt.it/category/progetti-e-bandi/
-- Fondazione Cariverona — https://www.fondazionecariverona.org/bandi/
+- Soka Gakkai IBISG — 8x1000 — https://ottopermille.sgi-italia.org/
+- Fondazione Cariplo — bandi — https://www.fondazionecariplo.it/contributi/bandi/
+- Fondazione Monte di Lombardia — https://www.fbml.it/bandi/
 - Fondazione CR Firenze — https://fondazionecrfirenze.it/bandi/
-- Compagnia di San Paolo — https://www.compagniadisanpaolo.it/it/cosa-facciamo/contributi/
 - Fondazione di Modena — https://www.fondazionedimodena.it/
-- Fondazione CR Lucca — Welfare e comunità — https://www.fondazionecarilucca.it/bandi/bando-2026-welfare-e-comunita
-- Fondazione Con il Sud — https://www.fondazioneconilsud.it/bandi/
-- Fondazione Amplifon (pagina corporate; bandi pubblici non confermati) — https://corporate.amplifon.com/en/our-identity/amplifon-foundation
 - Regione Lombardia — bandi politiche sociali — https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/politiche-sociali/
+- Regione Veneto (home) — https://www.regione.veneto.it/
+- Ministero del Lavoro — Terzo settore — https://lavoro.gov.it/temi-e-priorita/Terzo-settore-e-responsabilita-sociale-imprese/Pagine/default
+- Ministero della Salute — avvisi — https://www.salute.gov.it/portale/news/p3_2_1.jsp?lingua=italiano&menu=notizie&p=avvisi
 - Foncoop — avvisi — https://www.foncoop.coop/avvisi/
+- Fondazione Carit Terni — bandi in corso — https://www.fondazionecarit.it/bandi-in-corso
 - Obiettivo Europa — sostenibilità sociale — https://www.obiettivoeuropa.com/bandi/aperti/settore/sostenibilita-sociale/pagina/1/
 - Fondazione CR Firenze — bandi — https://fondazionecrfirenze.it/bandi/
-- Fondazione Carisbo — Servizi alla persona — https://fondazionecarisbo.it/bandi-e-iniziative/servizi-alla-persona/
 - Banca d'Italia — contributi liberali (finestre 1/1-28/2 e 1/7-31/8) — https://www.bancaditalia.it/focus/sostenibilita/contributi/index.html
 - Obiettivo Europa — tutti i bandi aperti (10 pagine) — https://www.obiettivoeuropa.com/bandi/aperti
 - BandIntelligence — bandi per enti del Terzo Settore — https://bandintelligence.it/bandi/forma/ente-terzo-settore
 - CSV Lombardia — sede Milano — https://www.csvlombardia.it/milano/
 - CSV Lombardia — sede Bergamo — https://www.csvlombardia.it/bergamo/
-- CSV Lombardia — sede Brescia — https://www.csvlombardia.it/brescia/
 - CSV Lombardia — sede Monza e Brianza — https://www.csvlombardia.it/monza-e-brianza/
 - CSV Lombardia — sede Pavia — https://www.csvlombardia.it/pavia/
 - CSV Lombardia — sede Sondrio — https://www.csvlombardia.it/sondrio/
@@ -206,7 +270,7 @@ Fonti lette: 59 su 63 · nuovi link candidati: 79 · pagine modificate: 32 · fo
   https://8xmille.induismo.it/presenta-un-progetto/
 - **Regione Emilia-Romagna — bandi sociale** (id 44): pagina quasi vuota: contenuto probabilmente caricato via JavaScript (questa fonte va controllata a mano o con uno strumento diverso)  
   https://sociale.regione.emilia-romagna.it/leggi-atti-bandi/bandi
-- **Regione Veneto (home)** (id 45): non raggiungibile (ConnectTimeout) — fallimenti consecutivi: 2  
-  https://www.regione.veneto.it/
-- **Ministero della Salute — avvisi** (id 47): non raggiungibile (HTTP 404) — fallimenti consecutivi: 1  
+- **Ministero della Salute — avvisi** (id 47): pagina quasi vuota: contenuto probabilmente caricato via JavaScript (questa fonte va controllata a mano o con uno strumento diverso)  
   https://www.salute.gov.it/portale/news/p3_2_1.jsp?lingua=italiano&menu=notizie&p=avvisi
+- **Regione Friuli Venezia Giulia — politiche per la famiglia** (id 80): non raggiungibile (ConnectTimeout) — fallimenti consecutivi: 1  
+  https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/politiche-famiglia/
